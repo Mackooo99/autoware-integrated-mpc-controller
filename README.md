@@ -132,6 +132,29 @@ The integrated controller's reported mean execution time was **2.20–2.26 ms**,
 
 A fully validated, copy-paste installation and experiment-reproduction guide is **not yet available**. Exact installation commands, launch arguments, simulator assets, topic remappings, and hardware requirements should be documented after testing on a clean checkout. Please do not assume the repository is plug-and-play with arbitrary Autoware versions.
 
+### Paths and environment variables
+
+The benchmark scripts default to the workspace layout used during the research and can be pointed elsewhere with environment variables:
+
+| Variable | Default | Used by |
+| --- | --- | --- |
+| `AUTOWARE_WS` | `~/autoware-new/Autoware/autoware` | `benchmark/scripts/*.sh`, `integration/run_scenario.sh` |
+| `MPC_WS` | `~/integrated_mpc_ws` | `benchmark/scripts/run_scenario.sh` |
+| `BENCHMARK_ROOT` | `~/control_benchmark` | `benchmark/scripts/run_experiment.sh`, `run_suite.sh` |
+| `SCENARIO_DIR` | `~/control_benchmark/scenarios` | `benchmark/scripts/run_scenario.sh` |
+
+The OpenSCENARIO files in [`benchmark/scenarios/`](benchmark/scenarios/) reference the AWSIM Nishishinjuku map through the placeholder `/path/to/awsim_map/`. Replace it with the absolute path to your map before running a scenario, for example:
+
+```bash
+sed -i 's#/path/to/awsim_map#'"$HOME"'/awsim_map#' benchmark/scenarios/*.yaml
+```
+
+### Data availability
+
+The repository keeps the per-run metrics (`summary.json`, `metadata.yaml`), time-series CSV files, plots, and the aggregated paper dataset. Raw simulator console logs, colcon build artifacts, and ROS 2 bag recordings are not tracked, to keep the repository small; they can be regenerated with the scripts in [`benchmark/scripts/`](benchmark/scripts/).
+
+Development notes kept during the project are in [`docs/development/`](docs/development/).
+
 ## Publications and Master's Thesis
 
 This repository accompanies research conducted by **Marija Ninković** at the **Faculty of Technical Sciences, University of Novi Sad**, under the supervision of **Prof. Milan Rapaić** (2026). The documents below provide the theoretical foundation, implementation details, and experimental analysis behind the integrated longitudinal–lateral MPC controller.

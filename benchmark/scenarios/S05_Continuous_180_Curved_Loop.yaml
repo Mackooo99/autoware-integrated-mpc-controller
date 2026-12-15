@@ -30,9 +30,9 @@ OpenSCENARIO:
   CatalogLocations: {}
   RoadNetwork:
     LogicFile:
-      filepath: '/home/nit-user/Documents/safeXloop/Marija/AWSIM/awsim_map/nishishinjuku_autoware_map/lanelet2_map.osm'
+      filepath: '/path/to/awsim_map/nishishinjuku_autoware_map/lanelet2_map.osm'
     SceneGraphFile:
-      filepath: '/home/nit-user/Documents/safeXloop/Marija/AWSIM/awsim_map/nishishinjuku_autoware_map/pointcloud_map.pcd'
+      filepath: '/path/to/awsim_map/nishishinjuku_autoware_map/pointcloud_map.pcd'
     TrafficSignals: {}
   Entities:
     ScenarioObject:

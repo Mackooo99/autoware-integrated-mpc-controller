@@ -3,7 +3,7 @@ scenario: S02
 scenario_number: 2
 run_id: 202
 date_utc: 2026-09-15T07:39:58Z
-autoware_workspace: /home/nit-user/autoware-new/Autoware/autoware
+autoware_workspace: ~/autoware-new/Autoware/autoware
 autoware_commit: 5b27e88e84683deb4afaf0aa917f80082a608871
 architecture: awf/universe/20250130
 vehicle_model: sample_vehicle

@@ -10,7 +10,7 @@ fi
 CONTROLLER="$1"
 REPETITIONS="${2:-1}"
 BAG_MODE="${3:-}"
-ROOT="${HOME}/control_benchmark"
+ROOT="${BENCHMARK_ROOT:-${HOME}/control_benchmark}"
 
 for RUN in $(seq 1 "${REPETITIONS}"); do
   for SCENARIO in 1 2 3 4 5; do

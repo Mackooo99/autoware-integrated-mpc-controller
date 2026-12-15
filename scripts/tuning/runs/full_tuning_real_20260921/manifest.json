@@ -31,7 +31,7 @@
       "steering_rate_rmse": 0.039108611918423485,
       "total": 1.9839439587280374
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default/S01/run_01",
     "callback_time_stats": {
       "mean": 2.2182682256637167,
       "median": 2.3945145,
@@ -81,7 +81,7 @@
       "steering_rate_rmse": 0.18659490210440716,
       "total": 10.647091564380228
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1141793950953676,
       "median": 2.4720785,
@@ -131,7 +131,7 @@
       "steering_rate_rmse": 0.11123640348709415,
       "total": 4.41317126165612
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default/S03/run_01",
     "callback_time_stats": {
       "mean": 2.32603083991996,
       "median": 2.41318,
@@ -181,7 +181,7 @@
       "steering_rate_rmse": 0.03392960821465524,
       "total": 2.517570860518071
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_001_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_001_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.1161386538131963,
       "median": 2.346205,
@@ -223,7 +223,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_001_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_001_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.0969179383007415,
       "median": 2.125628,
@@ -265,7 +265,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_001_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_001_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.289832324410609,
       "median": 2.279967,
@@ -315,7 +315,7 @@
       "steering_rate_rmse": 0.030818288116481476,
       "total": 2.026834550443715
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_002_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_002_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.1432802363796135,
       "median": 2.336399,
@@ -365,7 +365,7 @@
       "steering_rate_rmse": 0.17100214817939202,
       "total": 10.746084368228908
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_002_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_002_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1394043021276596,
       "median": 2.477228,
@@ -415,7 +415,7 @@
       "steering_rate_rmse": 0.09342004970433412,
       "total": 4.79889014014102
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_002_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_002_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.267085230339929,
       "median": 2.377223,
@@ -465,7 +465,7 @@
       "steering_rate_rmse": 0.04002600742805377,
       "total": 1.9617578872213706
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_003_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_003_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.2400950467784644,
       "median": 2.417167,
@@ -515,7 +515,7 @@
       "steering_rate_rmse": 0.4054348309553483,
       "total": 24.072515304702527
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_003_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_003_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.230286197142857,
       "median": 2.5603935,
@@ -565,7 +565,7 @@
       "steering_rate_rmse": 0.13610135237568866,
       "total": 4.870648801807625
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_003_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_003_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.511124215228426,
       "median": 2.5707425,
@@ -615,7 +615,7 @@
       "steering_rate_rmse": 0.031755155360325395,
       "total": 2.314954451029334
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_004_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_004_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.208022746017699,
       "median": 2.433258,
@@ -665,7 +665,7 @@
       "steering_rate_rmse": 0.36980286750866564,
       "total": 37.105232067532505
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_004_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_004_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.136697559866962,
       "median": 2.433507,
@@ -707,7 +707,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_004_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_004_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.337253085163494,
       "median": 2.3814945,
@@ -749,7 +749,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_005_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_005_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 0.909727382015306,
       "median": 0.12690200000000001,
@@ -791,7 +791,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_005_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_005_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 0.6740754116985378,
       "median": 0.125685,
@@ -833,7 +833,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_005_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_005_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 0.6336676069469835,
       "median": 0.120184,
@@ -883,7 +883,7 @@
       "steering_rate_rmse": 0.03706189706527342,
       "total": 2.273624125760214
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_006_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_006_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.0989007594381035,
       "median": 2.282706,
@@ -933,7 +933,7 @@
       "steering_rate_rmse": 0.18781293200392438,
       "total": 13.522059694008732
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_006_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_006_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.3345087788873036,
       "median": 2.819403,
@@ -983,7 +983,7 @@
       "steering_rate_rmse": 0.11020633158801194,
       "total": 4.815576171284008
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_006_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_006_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.261185288819876,
       "median": 2.3813925,
@@ -1033,7 +1033,7 @@
       "steering_rate_rmse": 0.04260306888410692,
       "total": 2.019805176680703
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_007_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_007_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.2207918110720564,
       "median": 2.4405275,
@@ -1083,7 +1083,7 @@
       "steering_rate_rmse": 0.35615596361969293,
       "total": 17.233863146820845
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_007_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_007_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1730955940298506,
       "median": 2.6138515,
@@ -1133,7 +1133,7 @@
       "steering_rate_rmse": 0.15099814605318834,
       "total": 5.017824899191134
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_007_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_007_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.327584800304878,
       "median": 2.4203954999999997,
@@ -1183,7 +1183,7 @@
       "steering_rate_rmse": 0.031175521031540757,
       "total": 2.0714487500674146
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_008_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_008_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.1750084406332455,
       "median": 2.407885,
@@ -1233,7 +1233,7 @@
       "steering_rate_rmse": 0.2401399580928963,
       "total": 12.45023082048471
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_008_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_008_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.063036735251799,
       "median": 2.457809,
@@ -1283,7 +1283,7 @@
       "steering_rate_rmse": 0.10605415608002496,
       "total": 4.628316462483679
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_008_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_008_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.3943392341085272,
       "median": 2.487545,
@@ -1333,7 +1333,7 @@
       "steering_rate_rmse": 0.044248986601940404,
       "total": 2.487282312007973
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_009_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_009_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.114986086177474,
       "median": 2.3377855,
@@ -1383,7 +1383,7 @@
       "steering_rate_rmse": 0.38875085041535773,
       "total": 40.433510743293446
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_009_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_009_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.0820464563662373,
       "median": 2.513514,
@@ -1425,7 +1425,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_009_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_009_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.3076487667281955,
       "median": 2.312234,
@@ -1475,7 +1475,7 @@
       "steering_rate_rmse": 0.029658644119407395,
       "total": 2.016140831403014
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_010_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_010_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.1653169452054795,
       "median": 2.3837954999999997,
@@ -1525,7 +1525,7 @@
       "steering_rate_rmse": 0.21080849775609087,
       "total": 12.583203119336957
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_010_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_010_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1164710467532464,
       "median": 2.4547784999999998,
@@ -1575,7 +1575,7 @@
       "steering_rate_rmse": 0.11071425258617953,
       "total": 4.6669158253773695
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_010_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_010_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.2374739558599694,
       "median": 2.339948,
@@ -1625,7 +1625,7 @@
       "steering_rate_rmse": 0.037912954323071714,
       "total": 1.8348786170898892
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.4110692461538465,
       "median": 2.4416884999999997,
@@ -1675,7 +1675,7 @@
       "steering_rate_rmse": 0.16862329272068047,
       "total": 10.60951881363609
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.069235482035928,
       "median": 2.4271019999999996,
@@ -1725,7 +1725,7 @@
       "steering_rate_rmse": 0.11616842947221971,
       "total": 5.103976648633558
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.2866657741607326,
       "median": 2.3569430000000002,
@@ -1775,7 +1775,7 @@
       "steering_rate_rmse": 0.03342660556654383,
       "total": 1.9306204361425365
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_012_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_012_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.0748619656946827,
       "median": 2.280728,
@@ -1825,7 +1825,7 @@
       "steering_rate_rmse": 0.26255648371261175,
       "total": 16.233328891625906
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_012_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_012_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1104721121751027,
       "median": 2.471184,
@@ -1875,7 +1875,7 @@
       "steering_rate_rmse": 0.10768503800086389,
       "total": 4.2402853340212
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_012_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_012_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.2402463809766022,
       "median": 2.342257,
@@ -1917,7 +1917,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_013_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_013_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.4115135472727274,
       "median": 2.308098,
@@ -1959,7 +1959,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_013_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_013_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 0.678203483226267,
       "median": 0.1138925,
@@ -2001,7 +2001,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_013_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_013_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 1.176125361334157,
       "median": 0.122895,
@@ -2051,7 +2051,7 @@
       "steering_rate_rmse": 0.03445810232245832,
       "total": 1.6804499745450945
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.208091343321918,
       "median": 2.326278,
@@ -2101,7 +2101,7 @@
       "steering_rate_rmse": 0.19381936658122442,
       "total": 11.788963882477914
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.214049144680851,
       "median": 2.554739,
@@ -2151,7 +2151,7 @@
       "steering_rate_rmse": 0.1035258885926374,
       "total": 4.0009582819341585
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.3890488312531204,
       "median": 2.439033,
@@ -2201,7 +2201,7 @@
       "steering_rate_rmse": 0.03377814354640396,
       "total": 2.332389963993823
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_015_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_015_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.219532737444934,
       "median": 2.474209,
@@ -2243,7 +2243,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_015_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_015_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1859422833217024,
       "median": 2.2098965,
@@ -2285,7 +2285,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_015_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_015_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.313826190080564,
       "median": 2.327611,
@@ -2327,7 +2327,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_016_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_016_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 1.0070959035867062,
       "median": 0.119382,
@@ -2369,7 +2369,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_016_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_016_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 0.631574365917603,
       "median": 0.123646,
@@ -2411,7 +2411,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_016_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_016_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 0.5935211177777778,
       "median": 0.1116085,
@@ -2461,7 +2461,7 @@
       "steering_rate_rmse": 0.03576903148734153,
       "total": 2.287173852493935
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_017_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_017_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.088696718446602,
       "median": 2.298922,
@@ -2511,7 +2511,7 @@
       "steering_rate_rmse": 0.18347577598367723,
       "total": 12.08586434753607
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_017_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_017_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.045043473469388,
       "median": 2.429566,
@@ -2561,7 +2561,7 @@
       "steering_rate_rmse": 0.10959744701693189,
       "total": 5.022367704982975
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_017_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_017_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 2.2517282053889174,
       "median": 2.348735,
@@ -2603,7 +2603,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_018_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_018_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.3901355760546643,
       "median": 2.276535,
@@ -2645,7 +2645,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_018_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_018_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1838359320909664,
       "median": 2.1455655,
@@ -2687,7 +2687,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_018_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_018_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 0.7932227142857143,
       "median": 0.125835,
@@ -2737,7 +2737,7 @@
       "steering_rate_rmse": 0.11429705072997914,
       "total": 4.222956234270605
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_019_coarse/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_019_coarse/S01/run_01",
     "callback_time_stats": {
       "mean": 2.1631997194183064,
       "median": 2.358523,
@@ -2787,7 +2787,7 @@
       "steering_rate_rmse": 0.4334346417593566,
       "total": 38.6421766142962
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_019_coarse/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_019_coarse/S02/run_01",
     "callback_time_stats": {
       "mean": 2.178616180952381,
       "median": 2.514374,
@@ -2829,7 +2829,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_019_coarse/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_019_coarse/S03/run_01",
     "callback_time_stats": {
       "mean": 1.3090537070628097,
       "median": 0.137506,
@@ -2879,7 +2879,7 @@
       "steering_rate_rmse": 0.035001399525934486,
       "total": 1.9666521148032086
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine00/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine00/S01/run_01",
     "callback_time_stats": {
       "mean": 2.1749221704745167,
       "median": 2.379292,
@@ -2929,7 +2929,7 @@
       "steering_rate_rmse": 0.18078077077639862,
       "total": 10.711125052148702
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine00/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine00/S02/run_01",
     "callback_time_stats": {
       "mean": 2.081081430397727,
       "median": 2.445741,
@@ -2979,7 +2979,7 @@
       "steering_rate_rmse": 0.10585746394819413,
       "total": 4.613302254331099
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine00/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine00/S03/run_01",
     "callback_time_stats": {
       "mean": 2.5104838368263476,
       "median": 2.528616,
@@ -3029,7 +3029,7 @@
       "steering_rate_rmse": 0.03038635117758635,
       "total": 1.9083184459815596
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine01/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine01/S01/run_01",
     "callback_time_stats": {
       "mean": 2.242814865842895,
       "median": 2.427041,
@@ -3079,7 +3079,7 @@
       "steering_rate_rmse": 0.20570423718850767,
       "total": 10.310028624803941
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine01/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine01/S02/run_01",
     "callback_time_stats": {
       "mean": 2.3495862044444444,
       "median": 2.630491,
@@ -3129,7 +3129,7 @@
       "steering_rate_rmse": 0.11958429952819533,
       "total": 4.479663149333909
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine01/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine01/S03/run_01",
     "callback_time_stats": {
       "mean": 2.344447869,
       "median": 2.4281835000000003,
@@ -3179,7 +3179,7 @@
       "steering_rate_rmse": 0.030219681216098748,
       "total": 1.9450833481134442
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine02/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine02/S01/run_01",
     "callback_time_stats": {
       "mean": 2.3388554063301967,
       "median": 2.478006,
@@ -3229,7 +3229,7 @@
       "steering_rate_rmse": 0.19123983455200838,
       "total": 10.81071025446556
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine02/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine02/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1028996975748933,
       "median": 2.42677,
@@ -3279,7 +3279,7 @@
       "steering_rate_rmse": 0.0999403282238478,
       "total": 4.479745663777532
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine02/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine02/S03/run_01",
     "callback_time_stats": {
       "mean": 2.2895006365482233,
       "median": 2.3765169999999998,
@@ -3329,7 +3329,7 @@
       "steering_rate_rmse": 0.03705580050944845,
       "total": 1.9626386660061899
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine03/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine03/S01/run_01",
     "callback_time_stats": {
       "mean": 2.1531211093474427,
       "median": 2.3265335,
@@ -3379,7 +3379,7 @@
       "steering_rate_rmse": 0.18049047937204835,
       "total": 9.90158006798533
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine03/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine03/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1206483181169755,
       "median": 2.541014,
@@ -3429,7 +3429,7 @@
       "steering_rate_rmse": 0.09705700131602395,
       "total": 4.1928502415958775
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine03/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine03/S03/run_01",
     "callback_time_stats": {
       "mean": 2.309152857360406,
       "median": 2.4024605,
@@ -3479,7 +3479,7 @@
       "steering_rate_rmse": 0.036541998070485054,
       "total": 2.022533985320565
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine04/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine04/S01/run_01",
     "callback_time_stats": {
       "mean": 2.1674630140845075,
       "median": 2.3829885,
@@ -3529,7 +3529,7 @@
       "steering_rate_rmse": 0.197728983008502,
       "total": 10.51219288035767
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine04/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine04/S02/run_01",
     "callback_time_stats": {
       "mean": 2.064561805714286,
       "median": 2.424907,
@@ -3579,7 +3579,7 @@
       "steering_rate_rmse": 0.09677679056575865,
       "total": 4.4183403144455395
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine04/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine04/S03/run_01",
     "callback_time_stats": {
       "mean": 2.230044093495935,
       "median": 2.3175815,
@@ -3629,7 +3629,7 @@
       "steering_rate_rmse": 0.03976163939460413,
       "total": 2.00769078504063
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine05/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine05/S01/run_01",
     "callback_time_stats": {
       "mean": 2.441863730633803,
       "median": 2.6891404999999997,
@@ -3679,7 +3679,7 @@
       "steering_rate_rmse": 0.17648163730873626,
       "total": 9.950835036886236
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine05/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine05/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1481434792560803,
       "median": 2.488115,
@@ -3729,7 +3729,7 @@
       "steering_rate_rmse": 0.10341031779749148,
       "total": 4.424287385725911
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_000_default_refine05/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_000_default_refine05/S03/run_01",
     "callback_time_stats": {
       "mean": 2.254643188716925,
       "median": 2.325622,
@@ -3779,7 +3779,7 @@
       "steering_rate_rmse": 0.03643040826553187,
       "total": 1.6948065136331403
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine00/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine00/S01/run_01",
     "callback_time_stats": {
       "mean": 2.206746307557118,
       "median": 2.3787814999999997,
@@ -3829,7 +3829,7 @@
       "steering_rate_rmse": 0.1770519508147824,
       "total": 11.443125626986378
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine00/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine00/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1527793669291335,
       "median": 2.53353,
@@ -3879,7 +3879,7 @@
       "steering_rate_rmse": 0.10207173161464714,
       "total": 4.373749629240287
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine00/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine00/S03/run_01",
     "callback_time_stats": {
       "mean": 2.330145186659773,
       "median": 2.3706055,
@@ -3929,7 +3929,7 @@
       "steering_rate_rmse": 0.03634427220855629,
       "total": 1.6478055063832224
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine01/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine01/S01/run_01",
     "callback_time_stats": {
       "mean": 2.3811708215200684,
       "median": 2.412394,
@@ -3979,7 +3979,7 @@
       "steering_rate_rmse": 0.17569770398588186,
       "total": 10.617414380218122
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine01/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine01/S02/run_01",
     "callback_time_stats": {
       "mean": 2.59190200136612,
       "median": 2.9537044999999997,
@@ -4029,7 +4029,7 @@
       "steering_rate_rmse": 0.10999730918943074,
       "total": 4.018636808538961
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine01/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine01/S03/run_01",
     "callback_time_stats": {
       "mean": 2.534384492760859,
       "median": 2.578073,
@@ -4079,7 +4079,7 @@
       "steering_rate_rmse": 0.050171244589473425,
       "total": 1.8440353435496473
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine02/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine02/S01/run_01",
     "callback_time_stats": {
       "mean": 2.2888914219298244,
       "median": 2.4558245000000003,
@@ -4129,7 +4129,7 @@
       "steering_rate_rmse": 0.22457046973197015,
       "total": 13.01798547346592
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine02/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine02/S02/run_01",
     "callback_time_stats": {
       "mean": 2.10498612,
       "median": 2.4450345,
@@ -4179,7 +4179,7 @@
       "steering_rate_rmse": 0.11256430504659778,
       "total": 3.978050767725505
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine02/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine02/S03/run_01",
     "callback_time_stats": {
       "mean": 2.313943027411168,
       "median": 2.364214,
@@ -4229,7 +4229,7 @@
       "steering_rate_rmse": 0.0326720217753659,
       "total": 1.6348048461668965
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine03/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine03/S01/run_01",
     "callback_time_stats": {
       "mean": 2.300332157522124,
       "median": 2.4039485000000003,
@@ -4279,7 +4279,7 @@
       "steering_rate_rmse": 0.20027738242434429,
       "total": 12.381938129011477
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine03/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine03/S02/run_01",
     "callback_time_stats": {
       "mean": 2.509359164772727,
       "median": 2.882025,
@@ -4329,7 +4329,7 @@
       "steering_rate_rmse": 0.12313983192490599,
       "total": 4.449307204996123
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine03/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine03/S03/run_01",
     "callback_time_stats": {
       "mean": 2.3989094105894107,
       "median": 2.4269455,
@@ -4379,7 +4379,7 @@
       "steering_rate_rmse": 0.036424195543759544,
       "total": 1.6333804216695005
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine04/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine04/S01/run_01",
     "callback_time_stats": {
       "mean": 2.297261687390543,
       "median": 2.4430915,
@@ -4429,7 +4429,7 @@
       "steering_rate_rmse": 0.17450871288436812,
       "total": 11.153247601880922
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine04/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine04/S02/run_01",
     "callback_time_stats": {
       "mean": 2.5217985704125176,
       "median": 2.964765,
@@ -4479,7 +4479,7 @@
       "steering_rate_rmse": 0.10605668946796383,
       "total": 4.163158158535855
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine04/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine04/S03/run_01",
     "callback_time_stats": {
       "mean": 2.2977628178589553,
       "median": 2.371044,
@@ -4529,7 +4529,7 @@
       "steering_rate_rmse": 0.031312863031508306,
       "total": 1.5917459681672357
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine05/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine05/S01/run_01",
     "callback_time_stats": {
       "mean": 2.627063250880282,
       "median": 2.8282005,
@@ -4579,7 +4579,7 @@
       "steering_rate_rmse": 0.23317912154069076,
       "total": 13.414059807941353
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine05/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine05/S02/run_01",
     "callback_time_stats": {
       "mean": 2.4971210127478756,
       "median": 2.9560139999999997,
@@ -4629,7 +4629,7 @@
       "steering_rate_rmse": 0.1132006590450216,
       "total": 4.115646370875037
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_014_coarse_refine05/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_014_coarse_refine05/S03/run_01",
     "callback_time_stats": {
       "mean": 2.3785280263702173,
       "median": 2.4514285,
@@ -4679,7 +4679,7 @@
       "steering_rate_rmse": 0.030753313324987985,
       "total": 1.8140797142526612
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine00/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine00/S01/run_01",
     "callback_time_stats": {
       "mean": 2.200025127640845,
       "median": 2.3646965,
@@ -4729,7 +4729,7 @@
       "steering_rate_rmse": 0.1498339521368874,
       "total": 10.465505121116013
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine00/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine00/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1764106775106082,
       "median": 2.485246,
@@ -4779,7 +4779,7 @@
       "steering_rate_rmse": 0.10097033279520648,
       "total": 4.817630581295905
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine00/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine00/S03/run_01",
     "callback_time_stats": {
       "mean": 2.2551612939121752,
       "median": 2.299454,
@@ -4829,7 +4829,7 @@
       "steering_rate_rmse": 0.03853530676697131,
       "total": 1.849022800548303
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine01/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine01/S01/run_01",
     "callback_time_stats": {
       "mean": 2.2076194360105914,
       "median": 2.376584,
@@ -4879,7 +4879,7 @@
       "steering_rate_rmse": 0.14755144863266859,
       "total": 9.013718729192037
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine01/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine01/S02/run_01",
     "callback_time_stats": {
       "mean": 2.2024088616262483,
       "median": 2.574122,
@@ -4929,7 +4929,7 @@
       "steering_rate_rmse": 0.1051589064400533,
       "total": 4.748437840234511
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine01/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine01/S03/run_01",
     "callback_time_stats": {
       "mean": 2.32195681982447,
       "median": 2.405337,
@@ -4979,7 +4979,7 @@
       "steering_rate_rmse": 0.03714261772035097,
       "total": 1.7713678030049698
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine02/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine02/S01/run_01",
     "callback_time_stats": {
       "mean": 2.2371918333333336,
       "median": 2.3653925,
@@ -5029,7 +5029,7 @@
       "steering_rate_rmse": 0.1552145474219532,
       "total": 10.493788949223275
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine02/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine02/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1952181489971347,
       "median": 2.4700569999999997,
@@ -5079,7 +5079,7 @@
       "steering_rate_rmse": 0.10836357440434205,
       "total": 5.185339552278293
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine02/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine02/S03/run_01",
     "callback_time_stats": {
       "mean": 2.316247848379052,
       "median": 2.358086,
@@ -5129,7 +5129,7 @@
       "steering_rate_rmse": 0.03739426287678632,
       "total": 1.888950870340599
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine03/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine03/S01/run_01",
     "callback_time_stats": {
       "mean": 2.110709172797263,
       "median": 2.318194,
@@ -5179,7 +5179,7 @@
       "steering_rate_rmse": 0.16392218788790974,
       "total": 10.769848046887546
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine03/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine03/S02/run_01",
     "callback_time_stats": {
       "mean": 2.1040338524096382,
       "median": 2.3861005,
@@ -5229,7 +5229,7 @@
       "steering_rate_rmse": 0.10266436691625602,
       "total": 5.224905674789849
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine03/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine03/S03/run_01",
     "callback_time_stats": {
       "mean": 2.2277147009829283,
       "median": 2.305833,
@@ -5279,7 +5279,7 @@
       "steering_rate_rmse": 0.03984218145061538,
       "total": 1.9321827089799937
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine04/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine04/S01/run_01",
     "callback_time_stats": {
       "mean": 2.2190320185185186,
       "median": 2.3452764999999998,
@@ -5329,7 +5329,7 @@
       "steering_rate_rmse": 0.17794554775483387,
       "total": 10.763280074171618
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine04/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine04/S02/run_01",
     "callback_time_stats": {
       "mean": 2.134059755364807,
       "median": 2.467364,
@@ -5379,7 +5379,7 @@
       "steering_rate_rmse": 0.1129233321927155,
       "total": 4.779128652176966
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine04/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine04/S03/run_01",
     "callback_time_stats": {
       "mean": 2.254442602746694,
       "median": 2.3161294999999997,
@@ -5429,7 +5429,7 @@
       "steering_rate_rmse": 0.03600597100159304,
       "total": 1.84897059399087
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine05/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine05/S01/run_01",
     "callback_time_stats": {
       "mean": 2.270402330114135,
       "median": 2.375386,
@@ -5479,7 +5479,7 @@
       "steering_rate_rmse": 0.1614573917987981,
       "total": 10.438150039180476
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine05/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine05/S02/run_01",
     "callback_time_stats": {
       "mean": 2.2525552600000003,
       "median": 2.554405,
@@ -5529,7 +5529,7 @@
       "steering_rate_rmse": 0.10998758356875003,
       "total": 5.166479963651288
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine05/S03/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine05/S03/run_01",
     "callback_time_stats": {
       "mean": 2.2842852625954198,
       "median": 2.343506,
@@ -5571,7 +5571,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine01_heldout/S04/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine01_heldout/S04/run_01",
     "callback_time_stats": {
       "mean": 2.1858367797636205,
       "median": 2.203663,
@@ -5613,7 +5613,7 @@
       "status": "FAIL",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_real_config_011_coarse_refine01_heldout/S05/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_real_config_011_coarse_refine01_heldout/S05/run_01",
     "callback_time_stats": {
       "mean": 2.3620834752335123,
       "median": 2.38903,

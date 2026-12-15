@@ -32,8 +32,8 @@ case "${RESULT_LABEL}" in
     ;;
 esac
 
-ROOT="${HOME}/control_benchmark"
-AUTOWARE_WS="${HOME}/autoware-new/Autoware/autoware"
+ROOT="${BENCHMARK_ROOT:-${HOME}/control_benchmark}"
+AUTOWARE_WS="${AUTOWARE_WS:-${HOME}/autoware-new/Autoware/autoware}"
 MONITOR_WS="${ROOT}/monitor_ws"
 
 printf -v SCENARIO_TAG "S%02d" "${SCENARIO_NUM}"

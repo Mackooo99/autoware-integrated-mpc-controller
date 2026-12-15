@@ -2,7 +2,7 @@
 
 set -e
 
-AUTOWARE_WS="$HOME/autoware-new/Autoware/autoware"
+AUTOWARE_WS="${AUTOWARE_WS:-$HOME/autoware-new/Autoware/autoware}"
 
 ARCHITECTURE="awf/universe/20250130"
 VEHICLE_MODEL="sample_vehicle"

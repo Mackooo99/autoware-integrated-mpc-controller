@@ -17,7 +17,7 @@ OpenSCENARIO:
         path: $(ros2 pkg prefix --share openscenario_experimental_catalog)/vehicle
   RoadNetwork:
     LogicFile:
-      filepath: /home/nit-user/autoware-new/Autoware/autoware/src/simulator/scenario_simulator/map/shinjuku_map/map
+      filepath: /path/to/autoware/src/simulator/scenario_simulator/map/shinjuku_map/map
     TrafficSignals:
       TrafficSignalController: []
   Entities:

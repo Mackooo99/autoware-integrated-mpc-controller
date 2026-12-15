@@ -1,2 +1,26 @@
+# Python
 __pycache__/
 *.pyc
+*.egg-info/
+
+# colcon / ROS 2 workspace artifacts
+build/
+install/
+log/
+
+# Raw experiment output (keep summaries, metrics and figures in git)
+*.log
+*.db3
+*.mcap
+
+# Editor and backup files
+*.bak
+*.bak_*
+*.bak.*
+*.swp
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key

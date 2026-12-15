@@ -15,8 +15,8 @@ setup(
     ],
     install_requires=["setuptools"],
     zip_safe=True,
-    maintainer="nit-user",
-    maintainer_email="nit-user@example.com",
+    maintainer="Marija Ninkovic",
+    maintainer_email="marijanink@gmail.com",
     description="Monitoring and benchmark logger for Autoware control experiments.",
     license="Apache-2.0",
     entry_points={

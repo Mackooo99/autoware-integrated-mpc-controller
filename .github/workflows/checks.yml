@@ -1,0 +1,40 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Python syntax
+        run: python3 -m compileall -q scripts benchmark/scripts benchmark/monitor_ws/src
+
+      - name: Shell syntax
+        run: |
+          for f in $(git ls-files '*.sh'); do bash -n "$f"; done
+
+      - name: XML well-formed (package.xml, launch files)
+        run: |
+          sudo apt-get install -y -qq libxml2-utils
+          xmllint --noout package.xml launch/*.xml benchmark/monitor_ws/src/*/package.xml
+
+      - name: YAML parses
+        run: |
+          pip install -q pyyaml
+          python3 - <<'PY'
+          import subprocess, yaml
+          files = subprocess.check_output(["git", "ls-files", "*.yaml", "*.yml"], text=True).split()
+          for f in files:
+              with open(f, encoding="utf-8") as fh:
+                  list(yaml.safe_load_all(fh))
+          print(f"{len(files)} YAML files OK")
+          PY
+
+      - name: No secrets or build artifacts committed
+        run: |
+          ! git grep -nE 'sk-ant-[A-Za-z0-9_-]{20}|ghp_[A-Za-z0-9]{30}|AKIA[0-9A-Z]{16}|BEGIN [A-Z ]*PRIVATE KEY'
+          ! git ls-files | grep -E '(^|/)(build|install|log)/|\.(db3|log)$'

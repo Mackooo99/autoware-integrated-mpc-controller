@@ -31,7 +31,7 @@
       "steering_rate_rmse": 0.03827179709785658,
       "total": 2.015165352636715
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_smoke2_config_000_default/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_smoke2_config_000_default/S01/run_01",
     "callback_time_stats": {
       "mean": 2.316523705726872,
       "median": 2.420433,
@@ -81,7 +81,7 @@
       "steering_rate_rmse": 0.17395671680146377,
       "total": 9.521839543290923
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_smoke2_config_000_default_heldout/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_smoke2_config_000_default_heldout/S02/run_01",
     "callback_time_stats": {
       "mean": 2.190515717808219,
       "median": 2.525639,

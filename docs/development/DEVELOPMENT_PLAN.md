@@ -11,10 +11,10 @@ Path shorthand used throughout:
 
 | Alias | Absolute path |
 |---|---|
-| `AW` | `/home/nit-user/autoware-new/Autoware/autoware` |
-| `PKG` | `/home/nit-user/integrated_mpc_ws/src/autoware_integrated_mpc_trajectory_follower` |
-| `BM` | `/home/nit-user/control_benchmark` |
-| `WS` | `/home/nit-user/integrated_mpc_ws` |
+| `AW` | `~/autoware-new/Autoware/autoware` |
+| `PKG` | `~/integrated_mpc_ws/src/autoware_integrated_mpc_trajectory_follower` |
+| `BM` | `~/control_benchmark` |
+| `WS` | `~/integrated_mpc_ws` |
 
 ---
 

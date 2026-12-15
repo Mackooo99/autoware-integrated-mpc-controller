@@ -23,7 +23,7 @@
       "status": "UNKNOWN",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_config_000_default/S01/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_config_000_default/S01/run_01",
     "callback_time_stats": {
       "mean": null,
       "median": null,
@@ -65,7 +65,7 @@
       "status": "UNKNOWN",
       "total": 1000.0
     },
-    "run_dir": "/home/nit-user/control_benchmark/results/tuning_config_000_default/S02/run_01",
+    "run_dir": "~/control_benchmark/results/tuning_config_000_default/S02/run_01",
     "callback_time_stats": {
       "mean": null,
       "median": null,

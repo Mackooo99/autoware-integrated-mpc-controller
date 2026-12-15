@@ -3,7 +3,7 @@
 CONTROLLER : baseline_stock
 SCENARIO   : S01
 RUN        : run_501
-FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S01/run_501/summary.json
+FILE       : ~/control_benchmark/results/baseline_stock/S01/run_501/summary.json
 ================================================================================
 
 {
@@ -130,7 +130,7 @@ FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S01/run_501
 CONTROLLER : baseline_stock
 SCENARIO   : S01
 RUN        : run_502
-FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S01/run_502/summary.json
+FILE       : ~/control_benchmark/results/baseline_stock/S01/run_502/summary.json
 ================================================================================
 
 {
@@ -257,7 +257,7 @@ FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S01/run_502
 CONTROLLER : baseline_stock
 SCENARIO   : S01
 RUN        : run_503
-FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S01/run_503/summary.json
+FILE       : ~/control_benchmark/results/baseline_stock/S01/run_503/summary.json
 ================================================================================
 
 {
@@ -384,7 +384,7 @@ FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S01/run_503
 CONTROLLER : final_integrated_mpc
 SCENARIO   : S01
 RUN        : run_601
-FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S01/run_601/summary.json
+FILE       : ~/control_benchmark/results/integrated_mpc_v1/S01/run_601/summary.json
 ================================================================================
 
 {
@@ -511,7 +511,7 @@ FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S01/run_
 CONTROLLER : final_integrated_mpc
 SCENARIO   : S01
 RUN        : run_602
-FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S01/run_602/summary.json
+FILE       : ~/control_benchmark/results/integrated_mpc_v1/S01/run_602/summary.json
 ================================================================================
 
 {
@@ -638,7 +638,7 @@ FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S01/run_
 CONTROLLER : final_integrated_mpc
 SCENARIO   : S01
 RUN        : run_603
-FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S01/run_603/summary.json
+FILE       : ~/control_benchmark/results/integrated_mpc_v1/S01/run_603/summary.json
 ================================================================================
 
 {
@@ -765,7 +765,7 @@ FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S01/run_
 CONTROLLER : baseline_stock
 SCENARIO   : S02
 RUN        : run_501
-FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S02/run_501/summary.json
+FILE       : ~/control_benchmark/results/baseline_stock/S02/run_501/summary.json
 ================================================================================
 
 {
@@ -892,7 +892,7 @@ FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S02/run_501
 CONTROLLER : baseline_stock
 SCENARIO   : S02
 RUN        : run_502
-FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S02/run_502/summary.json
+FILE       : ~/control_benchmark/results/baseline_stock/S02/run_502/summary.json
 ================================================================================
 
 {
@@ -1019,7 +1019,7 @@ FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S02/run_502
 CONTROLLER : baseline_stock
 SCENARIO   : S02
 RUN        : run_503
-FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S02/run_503/summary.json
+FILE       : ~/control_benchmark/results/baseline_stock/S02/run_503/summary.json
 ================================================================================
 
 {
@@ -1146,7 +1146,7 @@ FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S02/run_503
 CONTROLLER : final_integrated_mpc
 SCENARIO   : S02
 RUN        : run_601
-FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S02/run_601/summary.json
+FILE       : ~/control_benchmark/results/integrated_mpc_v1/S02/run_601/summary.json
 ================================================================================
 
 {
@@ -1273,7 +1273,7 @@ FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S02/run_
 CONTROLLER : final_integrated_mpc
 SCENARIO   : S02
 RUN        : run_602
-FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S02/run_602/summary.json
+FILE       : ~/control_benchmark/results/integrated_mpc_v1/S02/run_602/summary.json
 ================================================================================
 
 {
@@ -1400,7 +1400,7 @@ FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S02/run_
 CONTROLLER : final_integrated_mpc
 SCENARIO   : S02
 RUN        : run_603
-FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S02/run_603/summary.json
+FILE       : ~/control_benchmark/results/integrated_mpc_v1/S02/run_603/summary.json
 ================================================================================
 
 {
@@ -1527,7 +1527,7 @@ FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S02/run_
 CONTROLLER : baseline_stock
 SCENARIO   : S03
 RUN        : run_501
-FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S03/run_501/summary.json
+FILE       : ~/control_benchmark/results/baseline_stock/S03/run_501/summary.json
 ================================================================================
 
 {
@@ -1654,7 +1654,7 @@ FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S03/run_501
 CONTROLLER : baseline_stock
 SCENARIO   : S03
 RUN        : run_502
-FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S03/run_502/summary.json
+FILE       : ~/control_benchmark/results/baseline_stock/S03/run_502/summary.json
 ================================================================================
 
 {
@@ -1781,7 +1781,7 @@ FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S03/run_502
 CONTROLLER : baseline_stock
 SCENARIO   : S03
 RUN        : run_503
-FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S03/run_503/summary.json
+FILE       : ~/control_benchmark/results/baseline_stock/S03/run_503/summary.json
 ================================================================================
 
 {
@@ -1908,7 +1908,7 @@ FILE       : /home/nit-user/control_benchmark/results/baseline_stock/S03/run_503
 CONTROLLER : final_integrated_mpc
 SCENARIO   : S03
 RUN        : run_601
-FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S03/run_601/summary.json
+FILE       : ~/control_benchmark/results/integrated_mpc_v1/S03/run_601/summary.json
 ================================================================================
 
 {
@@ -2035,7 +2035,7 @@ FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S03/run_
 CONTROLLER : final_integrated_mpc
 SCENARIO   : S03
 RUN        : run_602
-FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S03/run_602/summary.json
+FILE       : ~/control_benchmark/results/integrated_mpc_v1/S03/run_602/summary.json
 ================================================================================
 
 {
@@ -2162,7 +2162,7 @@ FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S03/run_
 CONTROLLER : final_integrated_mpc
 SCENARIO   : S03
 RUN        : run_603
-FILE       : /home/nit-user/control_benchmark/results/integrated_mpc_v1/S03/run_603/summary.json
+FILE       : ~/control_benchmark/results/integrated_mpc_v1/S03/run_603/summary.json
 ================================================================================
 
 {

@@ -6,8 +6,8 @@ set -e
 # Autoware Controller Benchmark - Scenario Runner
 # ============================================================
 
-AUTOWARE_WS="$HOME/autoware-new/Autoware/autoware"
-SCENARIO_DIR="$HOME/control_benchmark/scenarios"
+AUTOWARE_WS="${AUTOWARE_WS:-$HOME/autoware-new/Autoware/autoware}"
+SCENARIO_DIR="${SCENARIO_DIR:-$HOME/control_benchmark/scenarios}"
 
 ARCHITECTURE="awf/universe/20250130"
 VEHICLE_MODEL="sample_vehicle"
@@ -120,7 +120,7 @@ fi
 
 source /opt/ros/humble/setup.bash
 source "$AUTOWARE_WS/install/setup.bash"
-source "$HOME/integrated_mpc_ws/install/setup.bash"
+source "${MPC_WS:-$HOME/integrated_mpc_ws}/install/setup.bash"
 
 # ------------------------------------------------------------
 # Information

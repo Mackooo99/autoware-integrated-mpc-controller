@@ -3,7 +3,7 @@
   <name>control_benchmark_monitor</name>
   <version>0.1.0</version>
   <description>Monitoring and benchmark logger for Autoware control experiments.</description>
-  <maintainer email="nit-user@example.com">nit-user</maintainer>
+  <maintainer email="marijanink@gmail.com">Marija Ninkovic</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
